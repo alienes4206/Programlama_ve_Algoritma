@@ -68,9 +68,7 @@ int main(void)
                 printf("%d. Öğrenci F ile geçti\n", i);
             }
         }
-        if (devamsızlık < 5)
-        {
-        }
+        
         printf("\n");
     }
 }
