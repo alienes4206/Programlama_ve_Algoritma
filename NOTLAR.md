@@ -1,7 +1,29 @@
-// Ali Enes Karpuzcu
+//Girilen sayıyı ekrana yazdırma
+//Girilen harfi yazdırma
 
-cd ..
-cd "Hedef_Klasor_Adi"
-gcc -Wall -Wextra main.c -o program && ./program
+// Girilen sayıları toplama 
+// Grilen sayıları çıkarma
+// Girilen sayıları Çarpma   ++
+// Girilen sayıları Bölme
+// Çarpım tablosu            ++
+// Tek çift kontrolü         ++
+// Büyük küçük               ++            
+// Hesap makinesi            ++
 
-gcc -Wall -Wextra /workspaces/Programlama_ve_Algoritma/"Hedef_Klasor_Adi"/main.c -o program && ./program
+//Çemberin çevresi           ++
+
+//Quiz+Vize+Final toplam not hesaplama  ++
+// Not ve devamsızlık hesaplama         ++
+// Not ve devamsızlık hesaplama diziler ++
+
+//Banka atm
+// Mayın tarlası
+// Metrapol 
+// Birim dönüştürücü
+// Sanal kütüphane
+// Otopark giriş çıkıç saatlik ücret toplam cro
+// Telefon rehberi
+// Basit zamanlayıcı
+// Pazar uygulaması
+
+
