@@ -12,4 +12,5 @@ int main(void)
     printf("( Girdiğiniz sayı %d  )\n", s);
     printf("(____________________)\n");
     printf("\n");
+    printf("\n");
 }
