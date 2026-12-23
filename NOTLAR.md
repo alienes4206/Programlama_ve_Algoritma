@@ -5,6 +5,7 @@
 // Grilen sayıları çıkarma
 // Girilen sayıları Çarpma   ++
 // Girilen sayıları Bölme
+// 0-10 arası çift sayıların karesinin toplamı 
 // Çarpım tablosu            ++
 // Tek çift kontrolü         ++
 // Büyük küçük               ++            
