@@ -8,6 +8,8 @@
 
 // Girilen sayıları Çarpma   ++
 
+
+
 // Girilen sayıları Bölme
 
 // 0-10 arası çift sayıların karesinin toplamı 
@@ -20,13 +22,22 @@
 
 // Hesap makinesi            ++
 
-//Çemberin çevresi           ++
+// Çemberin çevresi           ++
+
+
+
+// İç içe for ile dikdörtgen yapma ++
+
+// Değişken değiştirme
+
 
 //Quiz+Vize+Final toplam not hesaplama  ++
 
 // Not ve devamsızlık hesaplama         ++
 
 // Not ve devamsızlık hesaplama diziler ++
+
+
 
 //Banka atm
 
