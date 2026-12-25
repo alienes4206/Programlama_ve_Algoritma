@@ -1,25 +1,24 @@
 // Ali Enes Karpuzcu
-// Yarı çapı girilen çemberin çevresini hesap eden program 
+// Yarı çapı girilen çemberin çevresini hesap eden program
 
 #include <stdio.h>
 
 int main(void)
 {
+    float a;
+    float l;
+    float i;
+    float c;
+    l = 3.14;
+    i = 2;
 
-float a;
-float l;
-float i;
-float c;
-l=3.14;
-i=2;
+    printf("Çevresini hesaplamak istediğiniz çemberin yarıçapını giriniz\n");
+    scanf("%f", &a);
 
-printf("Cevresini hesaplamak istesiginiz cemberin yari capini giriniz\n");
-scanf("%f",&a);
+    c = a * l * i;
 
-c = a * l * i;
+    printf("%f yarıçaplı çemberinizin çevresi %f'dır\n", a, c);
 
-printf("%f yari capli cemberinizin cevresi %f dir\n",a,c);
-
-printf("  \n");
-return 0;
+    printf("  \n");
+    return 0;
 }
