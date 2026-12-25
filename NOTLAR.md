@@ -26,7 +26,12 @@
 
 
 
-// İç içe for ile dikdörtgen yapma ++
+//For döngüsüyle dikdörtgen
+//For döngüsüyle  dik üçgen
+//For döngüsüyle  dik ters üçgen
+
+
+
 
 // Değişken değiştirme
 
