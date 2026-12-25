@@ -4,7 +4,7 @@ int main(void)
 {
     int n;
 
-    printf("Kac ogrenci var: ");
+    printf("Kaç öğrenci var: ");
     scanf("%d", &n);
     printf("\n");
 
