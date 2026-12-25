@@ -6,7 +6,7 @@ int main(void) {
     
     int sayi;
     
-    printf("Hangi sayinin carpim tablosu: ");
+    printf("Hangi sayının çarpımı : ");
     scanf("%d", &sayi);
 
     for (int i = 1; i <= 10; i++) 

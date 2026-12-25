@@ -1,3 +1,6 @@
+// Ali Enes Karpuzcu
+// Öğrencilerin not ve devamsızlık bilgilerine göre harf notu ve geçme durumunu listeleyen program
+
 #include <stdio.h>
 
 int main(void)
@@ -30,7 +33,7 @@ int main(void)
     printf("\n");
     for (int i = 0; i < n; i++)
     {
-        printf("%d.Öğrenci %s\n", i + 1, isim[i]);
+        printf("%d. Öğrenci %s\n", i + 1, isim[i]);
 
         if (devamsizligi[i] > 4)
         {
@@ -38,7 +41,6 @@ int main(void)
         }
         else
         {
-
             if (notu[i] >= 90 && notu[i] <= 100)
                 harf[i] = 'A';
             else if (notu[i] >= 80)
@@ -52,7 +54,7 @@ int main(void)
             else if (notu[i] < 50)
                 harf[i] = 'F';
 
-            printf("%s'nin geçme notu %c (not:%d)\n", isim[i], harf[i], notu[i]);
+            printf("%s'nin geçme notu %c (not: %d)\n", isim[i], harf[i], notu[i]);
         }
 
         printf("%s'nin devamsızlığı %d\n\n", isim[i], devamsizligi[i]);

@@ -5,7 +5,6 @@
 
 int main(void)
 {
-
     int sayı1;
     int sayı2;
     char işlem;
@@ -20,7 +19,7 @@ int main(void)
     printf("Bölme / \n");
     printf("\n");
 
-    printf("Yapmak istrdiğiniz bir işlem giriniz\n");
+    printf("Yapmak istediğiniz bir işlem giriniz\n");
     printf("Örnek 3+2\n");
     printf("Örnek 5*8\n");
     scanf("%d %c %d", &sayı1, &işlem, &sayı2);
@@ -42,5 +41,6 @@ int main(void)
         sonuç = sayı1 / sayı2;
     }
 
-    printf("İşleminizin sonnucu %d\n", sonuç);
+    printf("İşleminizin sonucu %d\n", sonuç);
+    return 0;
 }
