@@ -27,9 +27,13 @@
 
 
 //For döngüsüyle dikdörtgen
+
 //For döngüsüyle  dik üçgen
+
 //For döngüsüyle  dik ters üçgen
+
 //For döngüsüyle  üçgen
+
 //For döngüsüyle Ağaç
 
 
