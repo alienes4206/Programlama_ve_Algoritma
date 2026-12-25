@@ -13,7 +13,7 @@ int main(void) {
     scanf("%d", &b);
 
     if (a > b) {
-        printf("%d, %d sayısından büyüktür.\n", a, b);
+        printf("%d, %d sayısından büyüktür \n", a, b);
     } else if (a < b) {
         printf("%d, %d sayısından küçüktür.\n", a, b);
     } else {
