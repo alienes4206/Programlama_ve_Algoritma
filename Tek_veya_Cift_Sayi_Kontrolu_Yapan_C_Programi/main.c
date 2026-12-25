@@ -10,19 +10,19 @@ int a ;
 int l ;
 int i;
 
-printf("Bir tam sayi giriniz\n");
+printf("Bir tam sayı giriniz\n");
 scanf("%d", &a);
 
 l = a % 2;
 
 if (l == 0)
 {
-printf("Girdiginiz sayi cifttir\n");
+printf("Girdiğiniz %d sayısı çifttir\n",a);
 }            
 
 if (l == 1)
 {
- printf("Girdiginiz %d sayisi tektir\n",a);
+ printf("Girdiğiniz %d sayısı tektir\n",a);
 }
 
 printf("  \n");
