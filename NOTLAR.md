@@ -26,15 +26,15 @@
 
 
 
-//For döngüsüyle dikdörtgen
+//For döngüsüyle dikdörtgen ++
 
-//For döngüsüyle  dik üçgen
+//For döngüsüyle  dik üçgen ++
 
-//For döngüsüyle  dik ters üçgen
+//For döngüsüyle  dik ters üçgen ++
 
-//For döngüsüyle  üçgen
-
-//For döngüsüyle Ağaç
+//For döngüsüyle  üçgen ++
+ 
+//For döngüsüyle Ağaç ++
 
 
 
