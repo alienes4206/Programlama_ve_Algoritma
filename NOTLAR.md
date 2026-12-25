@@ -38,7 +38,7 @@
 
 
 
-// Değişken değiştirme
+// Değişken değiştirme ++
 
 
 //Quiz+Vize+Final toplam not hesaplama  ++
