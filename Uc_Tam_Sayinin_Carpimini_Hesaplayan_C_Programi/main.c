@@ -18,7 +18,7 @@ scanf("%d", &a);
 printf("ikinci sayi\n");
 scanf("%d", &l);
 
-printf("ucuncu sayi\n");
+printf("ücüncü sayi \n");
 scanf("%d", &i);
 
 c = a * l * i;
