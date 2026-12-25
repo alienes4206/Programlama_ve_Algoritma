@@ -10,15 +10,15 @@ int l;
 int i;
 int c;
 
-printf("Carpmak istediginz 3 sayiyi girinizn\n");
+printf("Çarpmak istediğiniz 3 sayıyı giriniz\n");
 
-printf("Birinci sayi\n");
+printf("Birinci sayı\n");
 scanf("%d", &a);
 
-printf("ikinci sayi\n");
+printf("ikinci sayı\n");
 scanf("%d", &l);
 
-printf("ücüncü sayi \n");
+printf("üçüncü sayı\n");
 scanf("%d", &i);
 
 c = a * l * i;
