@@ -14,10 +14,10 @@ int main(void)
     printf("\n");
 
     printf("TAM SAYILARDA HESAP MAKİNESİ\n");
-    printf("Toplama +\n");
-    printf("Çıkartma -\n");
-    printf("Çarpma *\n");
-    printf("Bölme /\n");
+    printf("Toplama + \n");
+    printf("Çıkartma - \n");
+    printf("Çarpma * \n");
+    printf("Bölme / \n");
     printf("\n");
 
     printf("Yapmak istrdiğiniz bir işlem giriniz\n");
