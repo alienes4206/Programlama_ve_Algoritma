@@ -4,15 +4,15 @@
 
 // Girilen sayıları toplama ++
 
-// Grilen sayıları çıkarma
+// Grilen sayıları çıkarma ++
 
 // Girilen sayıları Çarpma   ++
 
 
 
-// Girilen sayıları Bölme
+// Girilen sayıları Bölme ++
 
-// 0-10 arası çift sayıların karesinin toplamı 
+// 0-10 arası çift sayıların karesinin toplamı ++
 
 // Çarpım tablosu            ++
 
@@ -56,8 +56,6 @@
 // Metrapol 
 
 // Birim dönüştürücü
-
-// Sanal kütüphane
 
 // Otopark giriş çıkıç saatlik ücret toplam 
 
