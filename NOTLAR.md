@@ -2,7 +2,7 @@
 
 //Girilen harfi yazdırma ++ 
 
-// Girilen sayıları toplama 
+// Girilen sayıları toplama ++
 
 // Grilen sayıları çıkarma
 
