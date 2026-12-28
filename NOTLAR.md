@@ -1,6 +1,6 @@
-//Girilen sayıyı ekrana yazdırma
+//Girilen sayıyı ekrana yazdırma ++
 
-//Girilen harfi yazdırma
+//Girilen harfi yazdırma ++ 
 
 // Girilen sayıları toplama 
 
