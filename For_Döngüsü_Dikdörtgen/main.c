@@ -1,3 +1,6 @@
+// Ali Enes Karpuzcu
+// For döngüsü ile dikdörtgen yapan program
+
 #include <stdio.h>
 int main(void)
 {
