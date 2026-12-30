@@ -1,3 +1,5 @@
+// Ali Enes Karpuzcu
+// For döngüsü ile ağaç yapan program
 #include <stdio.h>
 
 int main(void)
