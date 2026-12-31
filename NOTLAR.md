@@ -47,7 +47,7 @@
 
 // Not ve devamsızlık hesaplama diziler ++
 
-//Kullanıcı tarafından girilen n tane sayıdan en büyük çift sayıyı bulan program
+//Kullanıcı tarafından girilen n tane sayıdan en büyük çift sayıyı bulan program ++ 
 
 
 
