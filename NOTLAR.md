@@ -49,6 +49,8 @@
 
 //Kullanıcı tarafından girilen n tane sayıdan en büyük çift sayıyı bulan program ++ 
 
+//Kullanıcı tarafından girilen sayıdan küçük en büyük 5 in katı sayıyı bulan program ++
+
 
 
 //Banka atm
