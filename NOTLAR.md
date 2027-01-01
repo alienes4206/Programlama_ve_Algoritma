@@ -12,7 +12,8 @@
 
 // Kullanıcı tarafından girilen aralıktaki sayıların toplamı ++
 
-// Kullanıcı tarafından girilen aralıktaki sayıların toplamı v2 ++  (kullanıcı ilk sayıyı son sayıdan küçük girince ilk yapılan 0 gösteriyordu şimdi uyarı veriyor) 
+// Kullanıcı tarafından girilen aralıktaki sayıların toplamı v2 ++  
+(kullanıcı ilk sayıyı son sayıdan küçük girince ilk yapılan 0 gösteriyordu şimdi uyarı veriyor) 
 
 
 // Girilen sayıları Bölme ++
