@@ -8,6 +8,11 @@
 
 // Girilen sayıları Çarpma   ++
 
+// 1'den 100'e kadar olan sayıların toplamı ++
+
+// Kullanıcı tarafından girilen aralıktaki sayıların toplamı ++
+
+// Kullanıcı tarafından girilen aralıktaki sayıların toplamı v2 ++  (kullanıcı ilk sayıyı son sayıdan küçük girince ilk yapılan 0 gösteriyordu şimdi uyarı veriyor) 
 
 
 // Girilen sayıları Bölme ++
