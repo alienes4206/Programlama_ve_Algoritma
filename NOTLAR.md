@@ -15,6 +15,7 @@
 // Kullanıcı tarafından girilen aralıktaki sayıların toplamı v2 ++  
 (kullanıcı ilk sayıyı son sayıdan küçük girince ilk yapılan 0 gösteriyordu şimdi uyarı veriyor) 
 
+// Kullanıcı tarafından girilen 3 sayıdan büyüğünü ve küçüğünü bulan program ++
 
 // Girilen sayıları Bölme ++
 
@@ -30,8 +31,6 @@
 
 // Çemberin çevresi           ++
 
-
-
 //For döngüsüyle dikdörtgen ++
 
 //For döngüsüyle  dik üçgen ++
@@ -42,10 +41,7 @@
  
 //For döngüsüyle Ağaç ++
 
-
-
 // Değişken değiştirme ++
-
 
 //Quiz+Vize+Final toplam not hesaplama  ++
 
@@ -56,8 +52,6 @@
 //Kullanıcı tarafından girilen n tane sayıdan en büyük çift sayıyı bulan program ++ 
 
 //Kullanıcı tarafından girilen sayıdan küçük en büyük 5 in katı sayıyı bulan program ++
-
-
 
 //Banka atm
 
