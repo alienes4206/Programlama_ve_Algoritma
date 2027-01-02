@@ -55,6 +55,8 @@
 
 //Kullanıcı tarafından girilen sayıdan küçük en büyük 5 in katı sayıyı bulan program ++
 
+// Kullanıcı tarafından girilen metinde kaç tane istenilen karakter olduğunu bulan program ++
+
 //Banka atm
 
 // Mayın tarlası
