@@ -12,6 +12,8 @@
 
 // Kullanıcı tarafından girilen aralıktaki sayıların toplamı ++
 
+//Kullanıcı tarafından girilen n tane sayıdan çift ve tek sayıları ayırıp toplayan program ++
+
 // Kullanıcı tarafından girilen aralıktaki sayıların toplamı v2 ++  
 (kullanıcı ilk sayıyı son sayıdan küçük girince ilk yapılan 0 gösteriyordu şimdi uyarı veriyor) 
 
